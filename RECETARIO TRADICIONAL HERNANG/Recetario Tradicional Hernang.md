@@ -352,3 +352,40 @@ VARIANTES:
 • Ganache de chocolate blanco: sustituye el chocolate negro por chocolate blanco manteniendo exactamente las mismas proporciones.
 • Ganache de chocolate con leche: utiliza chocolate con leche o mezcla chocolate blanco y chocolate negro a partes iguales.
 --FIN_RECETA--
+
+--RECETA--
+ID: hernang-007
+TITULO: Ensalada de Gallina
+CATEGORIA: Tradicional navideña
+SECCION: Navidad Venezolana
+SUBSECCION: Acompañantes y ensaladas
+TIPO: Cena
+PORCIONES: 8 porciones
+ICONO: 🥗
+ETIQUETAS: Venezolana, Navidad, Ensalada, Tradicional, Acompañante
+CONCEPTO: Clásica ensalada de gallina navideña venezolana con pollo o gallina mechada, papas, zanahorias, guisantes y un toque opcional de manzana verde, ligada con un aderezo cremoso de mayonesa, mostaza, miel y vinagre de manzana.
+INGREDIENTES:
+• Mayonesa — 1½ tazas
+• Mostaza — 2 cdas
+• Miel — 1 cda
+• Vinagre de manzana — ¼ taza
+• Pechugas de pollo o gallina (cocidas y mechadas) — 2 unidades
+• Papas medianas (cocidas) — 4 unidades
+• Zanahorias grandes (cocidas) — 2 unidades
+• Manzana verde (opcional) — 1 unidad
+• Guisantes — ½ taza
+• Cebollín — 2 cdas
+• Perejil — 2 cdas
+• Sal — al gusto
+• Pimienta — al gusto
+PREPARACION:
+1. En un bol mezcla la mayonesa, la mostaza, la miel, el vinagre de manzana, la sal y la pimienta hasta obtener una salsa.
+2. Agrega el resto de los ingredientes y mezcla hasta que todo esté cubierto de la salsa.
+VALOR_NUTRICIONAL:
+Calorías: ~430 kcal (por porción)
+Proteínas: ~18 g
+Carbohidratos: ~24 g
+Grasas: ~29 g
+Fibra: ~3 g
+Sodio: ~420 mg
+--FIN_RECETA--
