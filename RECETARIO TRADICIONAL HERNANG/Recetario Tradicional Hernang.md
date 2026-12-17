@@ -389,3 +389,87 @@ Grasas: ~29 g
 Fibra: ~3 g
 Sodio: ~420 mg
 --FIN_RECETA--
+
+--RECETA--
+ID: hernang-008
+TITULO: Hallacas Navideñas (Merideñas)
+CATEGORIA: Tradicional navideña
+SECCION: Navidad Venezolana
+SUBSECCION: Platos principales
+RIESGOS: Alcohol, Soya
+TIPO: Cena
+PORCIONES: 50 hallacas
+ICONO: 🍖
+ETIQUETAS: Venezolana, Navidad, Merideña, Andina, Tradicional
+CONCEPTO: Hallacas merideñas tradicionales de masa de maíz onotada, rellenas con guiso crudo macerado de pernil de cochino, res y gallina con aliños picados y licuados, garbanzos y adornos clásicos, cocidas lentamente en fogón de leña.
+INGREDIENTES_GUISO:
+• Pernil de cochino troceado finamente — 1 kg
+• Carne de res troceada finamente — 2 kg
+• Gallina hervida y troceada sin huesos — 2 kg
+• Cebolla — 1½ kg
+• Ajo porro — ½ kg
+• Cebollín — ¼ kg
+• Ajo pelado — ¾ taza
+• Pimentón rojo sin semillas — 1 kg
+• Ají dulce — ¼ taza
+• Vino de cocina — 2 tazas
+• Vinagre de vino — 1 taza
+• Aceite — ½ litro
+• Onoto molido — al gusto
+• Salsa de soya — al gusto
+• Sal — al gusto
+• Pimienta — al gusto
+INGREDIENTES_ADORNO:
+• Pimentón rojo en julianas — 1 kg
+• Tocino cocido en tiritas (½ cm × 5 cm) — ½ kg
+• Cochino en tiritas (½ cm × 5 cm) — ½ kg
+• Pechuga de pollo o gallina sin hueso en tiras — ½ kg
+• Cebolla en aros — ½ kg
+• Alcaparras — 200 g
+• Aceitunas rellenas — 400 g
+• Pasas — ½ kg
+• Garbanzos cocidos o remojados — al gusto
+• Almendras sin concha (opcional) — al gusto
+INGREDIENTES_HOJAS_Y_ENVOLTURA:
+• Hojas de plátano de 30×30 cm — 50 unidades
+• Hojas de plátano de 20×20 cm — 50 unidades
+• Tiras de hoja de plátano de 15×20 cm (fajitas) — 50 unidades
+• Pabilo — 1 rollo
+INGREDIENTES_MASA:
+• Harina de maíz precocida — 2½ paquetes
+• Manteca de cochino — 5 tazas
+• Caldo de gallina — 3 tazas
+• Agua — 2 tazas
+• Papelón rallado — 1 taza
+• Semillas de onoto — 6 cdas
+• Sal — al gusto
+PREPARACION_GUISO:
+1. Corta finamente la mitad de los siguientes ingredientes: cebolla, ajo porro, cebollín, pimentón rojo y ají dulce.
+2. Procesa o licúa la otra mitad de los ingredientes anteriores junto con el ajo para crear una pasta suave.
+3. Mezcla con una cuchara de madera los ingredientes licuados y cortados junto con las carnes, el vino de cocina, el vinagre de vino, la salsa de soya, el onoto molido, el aceite, la sal y la pimienta.
+4. Deja macerar la mezcla de 10 a 12 horas (de un día para otro).
+PREPARACION_MASA:
+1. Hierve 1 taza de manteca de cochino con las semillas de onoto para colorearla y cuélala para descartar las semillas.
+2. Vierte la harina de maíz en una batea de madera o envase grande para amasar.
+3. Agrega la taza de manteca coloreada con onoto y 3 tazas de manteca sin colorear (reserva el resto para engrasar las hojas), junto con la sal y el papelón rallado, y une todo muy bien.
+4. Añade poco a poco las 3 tazas de caldo de gallina (y el agua según necesite) y amasa de nuevo hasta obtener una masa suave, completamente maleable, que no se pegue en las manos ni se cuartee al estirarla.
+PREPARACION_ARMADO_Y_COCCIÓN:
+1. Retira la vena gruesa de la orilla de las hojas de plátano, lávalas muy bien, sécalas con un paño y dispón en un mesón amplio las hojas, los adornos, la masa y el guiso crudo a tu alcance.
+2. Toma una hoja grande (30×30 cm), engrásala con un poquito de manteca onotada y coloca, por el lado contrario a las nervaduras y en el centro, una bola de masa. Adelgázala con los dedos hasta lograr ½ cm de grosor, formando una circunferencia simétrica.
+3. Agrega el guiso crudo en el centro y distribuye los adornos armoniosamente encima.
+4. Dobla por la parte ancha de la hoja para que se desprendan dos de los lados de la masa y caigan sobre el relleno. Toma los bordes, únelos y dóblalos; dobla luego los otros dos extremos creando un pliegue hasta cerrar bien.
+5. Dobla los extremos de la hoja hacia dentro, envuelve la hallaca con la hoja más pequeña (20×20 cm), asegúrala por el medio con la fajita (15×20 cm) y amárrala con pabilo cruzándolo dos veces en cada dirección.
+6. Cuando tengas varias hallacas listas, introdúcelas en una olla grande con agua hirviendo y cocínalas durante 5 horas en fogón de leña para garantizar la cocción total del guiso dentro de las hallacas.
+7. Retíralas, escúrrelas y déjalas enfriar por completo. Si es posible, espera un día entero antes de servirlas para apreciar mejor su sabor.
+ADVERTENCIAS: Comienza el primer día preparando el guiso crudo y déjalo macerar de 10 a 12 horas (de un día para otro) antes de armar las hallacas.|Las hojas compradas en paquetes suelen venir previamente soasadas en leña; si las recolectas frescas, pásalas sobre la llama de la cocina para hacerlas maleables.|Si agregas almendras opcionales en el adorno, ten en cuenta el alérgeno de frutos secos.
+VALOR_NUTRICIONAL:
+Calorías: ~640 kcal (por hallaca)
+Proteínas: ~30 g
+Carbohidratos: ~50 g
+Grasas: ~35 g
+Fibra: ~5 g
+Sodio: ~850 mg
+RECALENTADO:
+• En olla: introduce las hallacas en agua hirviendo por 20 minutos, retira y escurre.
+• En microondas: colócalas en un plato con algo de agua, tapadas, por unos 3 minutos.
+--FIN_RECETA--
