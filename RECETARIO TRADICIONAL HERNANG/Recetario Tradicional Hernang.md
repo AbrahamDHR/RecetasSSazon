@@ -591,3 +591,120 @@ TIPS_DE_USO:
 • Aprovechamiento y congelación: se congela muy bien ya rebanado junto con su salsa; las sobras son ideales para preparar sándwiches de pernil.
 --FIN_RECETA--
 
+--RECETA--
+ID: hernang-011
+TITULO: Lomo de Cerdo Acaramelado en Salsa de Panela
+CATEGORIA: Tradicional navideña
+SECCION: Navidad Venezolana
+SUBSECCION: Platos principales
+RIESGOS: Alcohol, Lácteos
+TIPO: Cena
+PORCIONES: 8 porciones
+ICONO: 🍖
+ETIQUETAS: Venezolana, Navidad, Estufa, Sin horno, Tradicional, Cerdo, Papelón
+CONCEPTO: Lomo de cerdo tierno cocinado en estufa (sin horno) con leche y aromáticos, glaseado en una reducción oscura y fragante de papelón (panela), vino tinto y clavos de olor molidos.
+INGREDIENTES_LOMO:
+• Lomo de cerdo — 1 pieza (525 g)
+• Aceite vegetal — 3 cdas (45 ml)
+• Cebolla grande en cuadritos — ½ unidad
+• Dientes de ajo picados — 4-5 unidades
+• Cilantro o perejil picado (tallos y hojas) — al gusto
+• Leche líquida — ½ taza (120 ml)
+• Agua — ½ taza (120 ml)
+• Sal — 1 cdta
+• Pimienta negra — ½ cdta (o al gusto)
+INGREDIENTES_SALSA_DE_PANELA:
+• Papelón (panela) en trozos o rallado — 120 g (aprox. 1 taza)
+• Vino tinto — ¼ taza (60 ml)
+• Clavos de olor molidos — ⅛ cdta
+PREPARACION_LOMO:
+1. Calienta el aceite en una cacerola y sella bien el lomo de cerdo por todos sus lados hasta dorarlo ligeramente.
+2. Agrega la cebolla, el ajo y el cilantro (o perejil, tallos y hojas) bien picaditos y rehoga brevemente.
+3. Incorpora la leche, el agua, la sal y la pimienta. Tapa la cacerola y cocina a fuego medio durante aproximadamente 1 hora, hasta que la carne esté blanda y su temperatura interna alcance 170 °F (77 °C).
+PREPARACION_SALSA_DE_PANELA:
+1. Mientras se cocina la carne, calienta en una olla pequeña a fuego medio el papelón, el vino tinto y los clavos de olor molidos hasta que el papelón se disuelva por completo y forme una salsa.
+2. Baña el lomo con la salsa de panela junto con los jugos de su cocción y cocina unos 10 minutos más.
+3. Retira del fuego, saca el lomo a un plato aparte y déjalo entibiar.
+4. Cuela la salsa de la cacerola devolviendo el líquido a la olla; procesa aparte la cebolla y los sólidos retenidos (con licuadora o procesador de inmersión) e incorpóralos de nuevo a la olla.
+5. Corta el lomo en rodajas, devuélvelo a la olla con la salsa y cocina a fuego suave unos minutos más hasta que la salsa reduzca, espese y barnice bien cada pieza. Si prefieres que solo el exterior quede oscuro y el centro más claro, glasea el lomo entero y rebánalo únicamente al momento de servir.
+ADVERTENCIAS: La salsa debe reducirse hasta quedar espesa para acaramelar la carne, por lo que no resulta un plato con abundante líquido.|No omitas los clavos de olor molidos (en la medida justa de ⅛ cdta): son clave para el aroma característico de la salsa.
+VALOR_NUTRICIONAL:
+Calorías: ~220 kcal (por porción)
+Proteínas: ~15 g
+Carbohidratos: ~17 g
+Grasas: ~10 g
+Fibra: ~0,5 g
+Sodio: ~335 mg
+IG: Moderado
+TIPS_DE_USO:
+• Tiempos de referencia: 15 min de preparación y ~1 h 30 min de cocción total en estufa (sin necesidad de horno).
+• Porciones: rinde 8 porciones de mesa navideña (junto a hallaca, pan de jamón y ensalada) o 4–5 porciones como plato principal único (ideal con ensalada de papas, espárragos al vapor o puré de coliflor).
+• Anticipación: como la mayoría de los asados, sabe aún mejor preparado con 1 o 2 días de antelación.
+VARIANTES:
+• Con azúcar morena y cítricos: puedes sustituir el papelón por azúcar morena (obtendrás un sabor más suave); en ese caso, cambiar el vino tinto por jugo de naranja o de parchita (maracuyá) equilibra muy bien la salsa.
+--FIN_RECETA--
+
+--RECETA--
+ID: hernang-012
+TITULO: Asado Negro al Estilo Venezolano
+CATEGORIA: Tradicional navideña
+SECCION: Navidad Venezolana
+SUBSECCION: Platos principales
+RIESGOS: Alcohol
+TIPO: Cena
+PORCIONES: 12 porciones
+ICONO: 🍖
+ETIQUETAS: Venezolana, Navidad, Tradicional, Res, Muchacho redondo, Papelón, Horno, Estufa
+CONCEPTO: Clásico asado negro venezolano de muchacho redondo marinado toda la noche con vegetales y especias, sellado en caramelo de papelón y cocido lentamente en vino al horno o en estufa hasta quedar tierno y bañado en su salsa oscura.
+INGREDIENTES_MARINADA:
+• Carne de res muchacho redondo (eye of round / redondo de ternera) — 1 pieza (2,5 kg)
+• Ajíes dulces picados — 6 unidades
+• Dientes de ajo grandes picados — 4-5 unidades
+• Cebollín picado — 4 tallos
+• Zanahorias medianas en medialunas — 2 unidades
+• Cebollas picadas — 2 unidades
+• Pimentón rojo picado — 1 unidad
+• Pimentón verde picado — 1 unidad
+• Ajo porro picado — 1 unidad
+• Comino molido — 1 cdta
+• Sal — 2 cdtas
+• Aceite vegetal — 6 cdas (90 ml)
+• Salsa inglesa (Worcestershire) — ¼ taza (60 ml)
+• Laurel — 2 hojas
+INGREDIENTES_COCCIÓN_Y_SALSA:
+• Aceite vegetal — 3 cdas (45 ml)
+• Papelón (panela) rallado o azúcar morena — 120 g
+• Vino tinto o blanco — 500 ml (½ litro)
+• Agua — 500 ml (½ litro)
+• Pimienta negra — al gusto
+• Orégano seco — al gusto
+PREPARACION_MARINADA:
+1. Pica las zanahorias en medialunas y el resto de los vegetales (ajíes dulces, ajo, cebollín, cebollas, pimentones y ajo porro) en cuadritos.
+2. Coloca la pieza de muchacho redondo en una olla o recipiente grande y úntala por completo con la sal, el comino, la salsa inglesa y las 6 cdas de aceite vegetal.
+3. Añade todos los vegetales picados y las hojas de laurel alrededor de la carne, tapa bien y refrigera durante 12 horas (toda la noche).
+PREPARACION_COCCIÓN_Y_SALSA:
+1. Al día siguiente, saca la carne de la nevera para que pierda un poco el frío. Si la vas a cocinar al horno, precaliéntalo a 325 °F (165 °C).
+2. En una olla grande y apta para horno (si usarás horno), calienta las 3 cdas de aceite con el papelón rallado (o azúcar morena) hasta formar un caramelo oscuro, cuidando que no se queme. Sella el muchacho por todos sus lados hasta dorarlo y oscurecerlo uniformemente.
+3. Incorpora los vegetales con todo el jugo de la marinada, el vino (tinto o blanco), el agua, la pimienta negra y el orégano seco. Lleva a hervor en la estufa durante unos minutos.
+4. Tapa la olla y cocina durante aproximadamente 2 horas: al horno a 325 °F (165 °C) o en la estufa a fuego bajo (si cocinas en estufa, revisa periódicamente y agrega más agua, caldo o vino si la salsa se seca).
+5. Cuando la carne esté bien tierna, retírala de la olla y déjala reposar hasta que enfríe por completo antes de cortarla, para que las rodajas queden enteras y no se rompan.
+6. Retira las hojas de laurel, procesa los vegetales junto con el líquido de cocción y, si deseas una salsa más sedosa, pásala por un colador (o déjala sin colar para una textura más rústica). Rectifica la sazón y, si hace falta, reduce a fuego medio hasta lograr el espesor deseado.
+7. Corta el asado negro en rodajas, sumérgelas en la salsa caliente y cocina a fuego medio durante 5 minutos más antes de servir (sirve salsa adicional aparte para que cada comensal agregue a gusto).
+ADVERTENCIAS: Planifica con al menos un día de anticipación para respetar las 12 horas de marinado en nevera y el enfriado completo antes de rebanar.|Vigila el caramelo de papelón al sellar la carne: debe oscurecerse bien pero sin quemarse para no amargar la salsa.|Ten en cuenta que la salsa Worcestershire tradicional contiene anchoas (pescado) y algunas marcas pueden contener trazas de gluten.
+VALOR_NUTRICIONAL:
+Calorías: ~455 kcal (por porción)
+Proteínas: ~47 g
+Carbohidratos: ~17 g
+Grasas: ~21 g
+Fibra: ~2 g
+Sodio: ~575 mg
+IG: Bajo-Moderado
+TIPS_DE_USO:
+• Tiempos de referencia: 12 h de marinado + ~2 h de cocción (al horno requiere menos vigilancia que en estufa).
+• Anticipación y congelación: sabe aún mejor preparado 1 o 2 días antes y se congela muy bien junto con su salsa.
+• Acompañamiento: en Navidad se sirve con hallacas, pan de jamón y ensalada de gallina; en comidas regulares va excelente con arroz blanco, puré de papas, tajadas o ensalada.
+• Aprovechamiento: las lonjas sobrantes son ideales para rellenar arepas (con ensalada rallada de zanahoria y repollo) o preparar salpicón; la salsa extra sirve como base para otros platos.
+--FIN_RECETA--
+
+
+
