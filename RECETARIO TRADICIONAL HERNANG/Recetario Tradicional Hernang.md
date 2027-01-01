@@ -522,3 +522,72 @@ Fibra: ~1 g
 Sodio: ~50 mg
 IG: Alto
 --FIN_RECETA--
+
+--RECETA--
+ID: hernang-010
+TITULO: Pernil de Cochino Navideño Horneado
+CATEGORIA: Tradicional navideña
+SECCION: Navidad Venezolana
+SUBSECCION: Platos principales
+RIESGOS: Alcohol, Gluten
+TIPO: Cena
+PORCIONES: 12 porciones
+ICONO: 🍖
+ETIQUETAS: Venezolana, Navidad, Horno, Tradicional, Pernil, Adobo
+CONCEPTO: Pernil navideño venezolano (paleta delantera de cerdo) marinado durante toda la noche en adobo de ajo, cebolla, especias, salsa inglesa y jugo de naranja, horneado lentamente hasta quedar muy jugoso y servido con su salsa reducida al vino dulce.
+INGREDIENTES_PERNIL:
+• Paleta delantera de cochino (cerdo) — 3,2 kg aprox.
+• Limón (para frotar y limpiar) — 1 unidad
+• Sal — 2 cdtas
+• Zanahoria cruda en bastoncitos (opcional, para mechar) — al gusto
+• Aceitunas rellenas de pimentón (opcional, para mechar) — al gusto
+• Alcaparras (opcional, para mechar) — al gusto
+INGREDIENTES_ADOBO:
+• Cebolla grande (o 2½ pequeñas) — 1 unidad
+• Dientes de ajo — 8 unidades
+• Aceite vegetal — ¼ taza (60 ml)
+• Vinagre balsámico o de vino — 3 cdas
+• Salsa inglesa (Worcestershire) — 2 cdas
+• Sal — 2 cdtas
+• Pimienta negra recién molida — ¾ cdta
+• Orégano seco (o mezcla de especias italianas) — ½ cdta
+• Laurel — 1 hoja
+• Jugo de naranja (o mandarina) — 1½ tazas (360 ml)
+INGREDIENTES_SALSA:
+• Vino dulce moscatel u otro vino tinto dulce — ½ taza (120 ml)
+• Salsa inglesa (Worcestershire) — 1 cda
+• Pimienta negra recién molida — ¼ cdta
+• Harina de trigo todo uso (opcional, para espesar) — 1 cda
+PREPARACION_ADOBO:
+1. Coloca en la licuadora o procesador de alimentos la cebolla, los dientes de ajo y el aceite, y procesa hasta formar una pasta homogénea.
+2. Vierte la pasta en un recipiente e incorpora la salsa inglesa, las 2 cdtas de sal del adobo, la pimienta negra, el vinagre balsámico, el orégano seco y la hoja de laurel.
+3. Mezcla bien y agrega finalmente el jugo de naranja (o mandarina) hasta integrar por completo la marinada.
+PREPARACION_PERNIL:
+1. Un día antes de hornear, limpia el pernil retirando el exceso de grasa superficial, frótalo con el limón, lávalo y sécalo bien con papel absorbente. Frótalo por todos lados con las 2 cdtas de sal y colócalo en una bandeja o recipiente hondo.
+2. Si deseas mecharlo (opcional), realiza punzadas en la carne con un cuchillo fino e introduce bastoncitos de zanahoria, aceitunas rellenas y alcaparras.
+3. Baña el pernil con todo el adobo cubriéndolo muy bien por todos los lados, tapa el envase y llévalo a la nevera de 8 a 12 horas (hasta el día siguiente).
+4. Saca el pernil de la nevera 30 minutos antes de cocinarlo y precalienta el horno a 400 °F (205 °C).
+5. Coloca el pernil junto con toda su marinada en una bandeja para hornear, cubre bien con papel aluminio y hornea durante aproximadamente 2 horas (unos 40 minutos por kilo), o hasta que la temperatura interna alcance 170 °F (77 °C).
+6. Sube el horno a 450 °F (230 °C), retira el papel aluminio y hornea 30 minutos más (o un poco más según el dorado deseado), bañándolo con los jugos de la bandeja. Si notas que se está secando, agrega un chorrito extra de jugo de naranja o mandarina.
+7. Retira del horno, pasa el pernil a otra fuente y déjalo reposar 1 hora completa antes de cortarlo en tajadas delgadas para conservar todos sus jugos.
+PREPARACION_SALSA:
+1. Vierte los jugos de la bandeja en una olla, raspando bien las partículas doradas adheridas al fondo (donde se concentra el sabor).
+2. Agrega el vino dulce, la salsa inglesa y la pimienta negra. Si la salsa quedó muy líquida y deseas espesarla, disuelve la cucharada de harina de trigo en un poco de líquido frío y añádela.
+3. Rectifica la sazón y cocina a fuego medio durante 5 minutos revolviendo constantemente.
+4. Si prefieres una salsa más tersa, cuélala presionando bien los sólidos contra el colador; si prefieres conservar toda la textura del adobo, sírvela sin colar sobre el pernil rebanado.
+ADVERTENCIAS: Planifica con 1 o 2 días de anticipación: el pernil necesita 8 a 12 horas de marinado en nevera y 1 hora de reposo tras hornear antes de rebanarlo.|Calcula unos 40 minutos de cocción tapado por cada kilo de carne (ajustar el tiempo si la pieza es mayor o menor a 3,2 kg).|La harina de trigo en la salsa es opcional (si se omite y la salsa inglesa es sin gluten, la receta queda libre de gluten); ten en cuenta que la salsa Worcestershire tradicional contiene anchoas (pescado).
+VALOR_NUTRICIONAL:
+Calorías: ~410 kcal (por porción)
+Proteínas: ~39 g
+Carbohidratos: ~8 g
+Grasas: ~23 g
+Fibra: ~0,5 g
+Sodio: ~620 mg
+IG: Bajo
+TIPS_DE_USO:
+• Tiempos de referencia: 30 min de preparación activa, 8–12 h de marinado, ~2 h 30 min de horneado y 1 h de reposo.
+• Prepararlo uno o dos días antes de la cena concentra los sabores y facilita cortarlo en lonjas delgadas.
+• Variante cítrica: el jugo de naranja puede sustituirse total o parcialmente por jugo de mandarina.
+• Aprovechamiento y congelación: se congela muy bien ya rebanado junto con su salsa; las sobras son ideales para preparar sándwiches de pernil.
+--FIN_RECETA--
+
